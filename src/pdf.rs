@@ -15,6 +15,9 @@ pub fn to_pdf(input: &Path, output: &Path) -> anyhow::Result<()> {
     let tab = browser.new_tab()?;
     tab.navigate_to(&file_url)?;
     tab.wait_until_navigated()?;
+    // Web fonts load asynchronously, and printing before they are ready
+    // embeds fallback fonts or produces empty pages.
+    tab.evaluate("document.fonts.ready.then(() => true)", true)?;
 
     let options = PrintToPdfOptions {
         print_background: Some(true),
