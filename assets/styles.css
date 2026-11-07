@@ -60,7 +60,7 @@ tr {
 }
 
 td {
-    padding: 4px 12px;
+    padding: 3px 12px;
 
     &:nth-child(2) {
         text-align: right;
