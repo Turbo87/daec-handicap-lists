@@ -339,6 +339,8 @@ ASW 24,106,x,x,x,x,,
 ASW 24 B,106,x,x,x,x,,
 ASW 24 E,106,x,x,x,x,,
 D 40,106,x,x,x,,,
+DG 1000S neo 18m,106,x,,,,,x
+DG 1000T neo 18m,106,x,,,,,x
 DG 200,106,x,x,x,,,
 DG 200 17m,106,x,x,,,,
 DG 400,106,x,x,x,,,
@@ -358,11 +360,10 @@ BS-1,105,x,x,,,,
 Calif A 21,105,x,,,,,x
 Calif A 21 SJ,105,x,,,,,x
 D 36,105,x,x,,,,
+DG 1000e neo 18m,105,x,,,,,x
 DG 1000M 18m,105,x,,,,,x
 DG 1000S 18m,105,x,,,,,x
-DG 1000S neo 18m,105,x,,,,,x
 DG 1000T 18m,105,x,,,,,x
-DG 1000T neo 18m,105,x,,,,,x
 DG 300 WL,105,x,x,x,x,,
 DG 300G WL,105,x,x,x,x,,
 DG 303,105,x,x,x,x,,
@@ -376,7 +377,6 @@ AFH 24,104,x,x,x,x,,
 Applebay Zuni II,104,x,x,x,,,
 CB-15 Crystal,104,x,x,x,,,
 DG 1000 neo 18m FG,104,x,,,,,x
-DG 1000e neo 18m,104,x,,,,,x
 DG 300,104,x,x,x,x,,
 DG 500 20m,104,x,,,,,x
 DG 500 M 20m,104,x,,,,,x
