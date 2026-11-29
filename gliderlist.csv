@@ -443,6 +443,7 @@ ID,Glider,Model,Manufacturer,Competition Class,Kind,Double Seater,Winglets,Exclu
 450,Discus 2,Discus 2T,Schempp-Hirth,Standard,MG,,,,,,108,108,108,108,108,108,108,108,108,108,108,108
 451,Discus 2,Discus 2a,Schempp-Hirth,Standard,GL,,,,,,108,108,108,108,108,108,109,109,109,109,109,109
 452,Discus 2,Discus 2b,Schempp-Hirth,Standard,GL,,,,,,108,108,108,108,108,108,108,108,108,108,108,108
+453,Discus 2,Discus 2bFES,Schempp-Hirth,Standard,FG,,,,,,,,,,,,,,,,,108
 454,Discus 2,Discus 2c 15m,Schempp-Hirth,Standard,GL,,,,,,108,108,108,108,108,108,108,108,108,108,108,108
 455,Discus 2,Discus 2cFES 15m,Schempp-Hirth,Standard,FG,,,,,,108,108,108,108,108,108,108,108,108,108,108,108
 456,Discus 2,Discus 2cT 15m,Schempp-Hirth,Standard,MG,,,,,,108,108,108,108,108,108,108,108,108,108,108,108
@@ -559,6 +560,7 @@ ID,Glider,Model,Manufacturer,Competition Class,Kind,Double Seater,Winglets,Exclu
 569,ASW 27,ASW 27-J,Alexander Schleicher,15,MG,,,,,,114,114,114,114,114,114,114,114,114,114,114,114
 570,SB 7,SB 7,Akaflieg Braunschweig,Club,GL,,,,,,100,100,100,100,100,100,100,100,100,100,100,100
 571,SF 34,SF 34 RG,Scheibe-Flugzeugbau,Double,GL,x,,,,,87,87,87,87,87,87,87,87,87,87,87,87
+572,RF 5,RF 5 B,Fournier,Double,MG,x,,,,,,,,,,,,,,,,78
 573,L23 SuperBlanik,L23 SuperBlanik,LET,Double,GL,x,,,x,,78,78,78,78,78,78,78,78,78,78,78,78
 574,Lom-61 Favorit,Lom-61 Favorit,Lommatzsch,Club,GL,,,,x,,75,75,75,75,75,75,75,75,75,75,75,75
 575,DG 300,DG 300G WL,DG Flugzeugbau,Standard,MG,,x,,,,105,105,105,105,105,105,105,105,105,105,105,105
@@ -671,3 +673,83 @@ ID,Glider,Model,Manufacturer,Competition Class,Kind,Double Seater,Winglets,Exclu
 684,Gö-4,Gö-4,Schempp-Hirth,Club,GL,x,,,x,,54,54,54,54,54,54,54,54,54,54,54,54
 685,L-13SE Vivat,L-13SE Vivat,LET,Double,MG,x,,,,x,74,74,74,74,74,74,74,74,74,74,74,74
 686,Schneider ES-60,Schneider ES-60,Edmund Schneider,Club,GL,,,,x,,79,79,79,79,79,79,79,79,79,79,79,79
+687,Sonex Xenos,Sonex Xenos,Sonex Aircraft,Double,MG,x,,,,,,,,,,,,,,,,70
+688,DFS Zögling,DFS Zögling,DFS,Club,GL,,,,x,,,,,,,,,,,,,25
+689,SG 38,SG 38,DFS,Club,GL,,,,x,,,,,,,,,,,,,22
+690,AV.22,AV.22,Fauvel,Club,GL,x,,,x,,,,,,,,,,,,,74
+691,Ventus 3 15m,Ventus 3E 15m,Schempp-Hirth,15,FG,,,,,,,,,,,,,,,,,116
+692,Marske Pioneer IV 15M,Marske Pioneer IV Prototype 15M,Marske Aircraft,15,GL,,,,,,,,,,,,,,,,,106
+693,Marske Monarch E,Marske Monarch E,Marske Aircraft,Club,GL,,,,,,,,,,,,,,,,,53
+694,Super Floater,Super Floater,US Aviation,Club,GL,,,,,,,,,,,,,,,,,45
+695,Chilton Olympia,Chilton Olympia,Chilton Aircraft,Club,GL,,,,x,,,,,,,,,,,,,64
+696,AMT-200 Super Ximango,AMT-200 Super Ximango,Aeromot,Double,MG,x,,,,,,,,,,,,,,,,70
+697,Mosquito,Mosquito WL,Glasflügel,15,GL,,x,,,,,,,,,,,,,,,108
+698,SZD-52 Krokus,SZD-52-3 Krokus S,PZL Bielsko,Club,GL,,,,,,,,,,,,,,,,,100
+699,Caudron C.800,Caudron C.800,SNCAN,Double,GL,x,,,x,,,,,,,,,,,,,68
+700,Castel C-310P,Castel C-310P,Castel,Club,GL,,,,x,,,,,,,,,,,,,70
+701,A60 Fauconne,A60 Fauconne,Avialsa,Club,GL,,,,x,,,,,,,,,,,,,78
+702,SNC-34 Alliance,SNC-34 Alliance,Centrair,Double,GL,x,,,,,,,,,,,,,,,,86
+703,Nord 2000,Nord 2000,SNCAN,Club,GL,,,,x,,,,,,,,,,,,,64
+704,VMA.200 Milan,VMA.200 Milan,Victor Minié Aviation,Club,GL,,,,x,,,,,,,,,,,,,80
+705,Ventus 2c 18m,Ventus 2cxaT 18m,Schempp-Hirth,18,MG,,,,,,,,,,,,,,,,,121
+706,Ventus 2c 15m,Ventus 2cxaT 15m,Schempp-Hirth,15,MG,,,,,,,,,,,,,,,,,115
+707,Moswey III,Moswey III,Moswey,Club,GL,,,,x,,,,,,,,,,,,,66
+708,Marske Pioneer III,Marske Pioneer III,Marske Aircraft,15,GL,,,,,,,,,,,,,,,,,105
+709,Hall Cherokee II,Hall Cherokee II,Stan Hall,Club,GL,,,,x,,,,,,,,,,,,,65
+710,Breguet 904,Breguet 904 S,Breguet Aviation,Club,GL,x,,,x,,,,,,,,,,,,,88
+711,Wassmer WA-21,Wassmer WA-21,Wassmer Aviation,Club,GL,,,,x,,,,,,,,,,,,,74
+712,CARMAM JP 15-36,CARMAM JP 15-36,CARMAM,Club,GL,,,,,,,,,,,,,,,,,96
+713,CARMAM JP 15-34,CARMAM JP 15-34,CARMAM,Club,GL,,,,,,,,,,,,,,,,,94
+714,Edelweiss C.30,Edelweiss C.30,Siren,Club,GL,,,,x,,,,,,,,,,,,,90
+715,AT01 (Antares FES),AT01 (Antares FES),AdvanTec,Open,FG,,,,,,,,,,,,,,,,,122
+716,TST-13 Junior,TST-13 Junior,TeST,Club,MG,,,,,,,,,,,,,,,,,78
+717,SF 25A Falke,SF 25A Falke,Scheibe-Flugzeugbau,Double,MG,x,,,x,,,,,,,,,,,,,60
+718,EoN Olympia 463,EoN Olympia 463,Elliotts of Newbury,Club,GL,,,,x,,,,,,,,,,,,,85
+719,GP 15 Jeta,GP 15 SE Jeta,GP Gliders,15,FG,,,,,,,,,,,,,,,,,116
+720,GP 15 Jeta,GP 15 E Jeta,GP Gliders,15,FG,,,,,,,,,,,,,,,,,116
+721,Wassmer WA-30,Wassmer WA-30,Wassmer,Club,GL,x,,,x,,,,,,,,,,,,,72
+722,Let L-33,Let L-33,Let,Club,GL,,,,x,,,,,,,,,,,,,86
+723,GFW 4,GFW 4,Gerhard Wagner,Club,FG,,,,,,,,,,,,,,,,,87
+724,LF-109 Pionýr,LF-109 Pionýr,LET,Club,GL,x,,,x,,,,,,,,,,,,,70
+725,Discus 2c 18m,Discus 2c DLR 18m,Schempp-Hirth,18,GL,,,,,,,,,,,,,,,,,114
+726,Marske Pioneer IV 15M,Marske Pioneer IV 15M,Marske Aircraft,15,GL,,,,,,,,,,,,,,,,,108
+727,Marske Monarch G,Marske Monarch G,Marske Aircraft,Club,GL,,,,,,,,,,,,,,,,,56
+728,HpH 304 TS Twin Shark,HpH 304 TS Twin Shark FES,HpH Sailplanes,Double,FG,x,,,,,,,,,,,,,,,,119
+729,Nhapecan II,Nhapecan II,IPE,Double,GL,x,,,,,,,,,,,,,,,,78
+730,Schweizer SGU 1-20,Schweizer SGU 1-20,Schweizer Aircraft,Club,GL,,,,x,,,,,,,,,,,,,58
+731,Neiva B,Neiva B Monitor,Indústria Aeronáutica Neiva,Double,GL,x,,,x,,,,,,,,,,,,,55
+732,Albastar AS 15 m,Albastar AS 15 m,Albastar,15,FG,,,,,,,,,,,,,,,,,98
+733,Breguet 900,Breguet 900 S,Breguet Aviation,Club,GL,,,,x,,,,,,,,,,,,,78
+734,Gö-1,Gö-1,Schempp-Hirth,Club,GL,,,,x,,,,,,,,,,,,,54
+735,LS 8 18m,LS 8 18m Jet,DG Flugzeugbau,18,MG,,,,,,,,,,,,,,,,,114
+736,LS 8,LS 8 Jet neo,DG Flugzeugbau,Standard,MG,,x,,,,,,,,,,,,,,,109
+737,LS 8,LS 8 Jet,DG Flugzeugbau,Standard,MG,,,,,,,,,,,,,,,,,108
+738,Mg 23 SL,Mg 23 SL,Oberlerchner,Club,GL,,,,x,,,,,,,,,,,,,85
+739,Z-125 Šohaj 2,Z-125 Šohaj 2,Zlín,Club,GL,,,,x,,,,,,,,,,,,,80
+740,Z-425 Šohaj 3,Z-425 Šohaj 3,Zlín,Club,GL,,,,x,,,,,,,,,,,,,80
+741,Z-25 Šohaj 1,Z-25 Šohaj 1,Zlín,Club,GL,,,,x,,,,,,,,,,,,,80
+742,Woodstock One,Woodstock One,Maupin,Club,GL,,,,,,,,,,,,,,,,,64
+743,Carbon Dragon,Carbon Dragon,Maupin,Club,GL,,,,,,,,,,,,,,,,,59
+744,Schweizer SGS 2-8,Schweizer SGS 2-8,Schweizer Aircraft,Double,GL,x,,,x,,,,,,,,,,,,,52
+745,SVC Mačka,SVC Mačka,SVC,Club,GL,,,,x,,,,,,,,,,,,,54
+746,SZD-15 Sroka,SZD-15 Sroka,PZL Bielsko,Club,GL,,,,x,,,,,,,,,,,,,78
+747,Rubik R-11b Cimbora,Rubik R-11b Cimbora,Aero Ever,Double,GL,x,,,x,,,,,,,,,,,,,62
+748,2G,2G,Høgslund/Traugott-Olsen,Double,GL,x,,,x,,,,,,,,,,,,,47
+749,LAK-17 15m,LAK-17A FES 15m,Sportinė Aviacija,15,FG,,,,,,,,,,,,,,,,,113
+750,LAK-17 18m,LAK-17A FES 18m,Sportinė Aviacija,18,FG,,,,,,,,,,,,,,,,,119
+751,M-28 Orlik,M-28 Orlik,-,Club,GL,,,,x,,,,,,,,,,,,,86
+752,M-35 Orlik,M-35 Orlik,-,Club,GL,,,,x,,,,,,,,,,,,,86
+753,TST-3 Alpin T,TST-3 Alpin T,TeST Gliders,Club,MG,,,,,,,,,,,,,,,,,86
+754,1COMET,1COMET Electric,1comet,15,FG,,,,,,,,,,,,,,,,,98
+755,Swift 3,Swift 3 Electric,Aériane,Club,FG,,,,,,,,,,,,,,,,,88
+756,JS3 15m,JS3 FES 15m,Jonker Sailplanes,15,FG,,,,,,,,,,,,,,,,,116
+757,JS3 18m,JS3 FES 18m,Jonker Sailplanes,18,FG,,,,,,,,,,,,,,,,,122
+758,Monerai S,Monerai S,Monnett,Club,GL,,,,,,,,,,,,,,,,,74
+759,ULF-1,ULF-1,EEL,Club,GL,,,,,,,,,,,,,,,,,45
+760,ULF-2,ULF-2,EEL,Club,MG,,,,,,,,,,,,,,,,,50
+761,Hols der Teufel,Hols der Teufel,Alexander Schleicher,Club,GL,,,,x,,,,,,,,,,,,,47
+762,Diana 4,Diana 4 ER,Avionic,18,FG,,,,,,,,,,,,,,,,,122
+763,Spyr,Spyr V,Segelflugzeugbau Zürich,Club,GL,x,,,x,,,,,,,,,,,,,80
+764,AK-X,AK-X,Akaflieg Karlsruhe,15,GL,,,,,,,,,,,,,,,,,114
+765,AS 35 Mi 20m,AS 35 Mi 20m,Alexander Schleicher,Open,MG,,,,,,,,,,,,,,,,,126
+766,AS 35 Mi 18m,AS 35 Mi 18m,Alexander Schleicher,18,MG,,,,,,,,,,,,,,,,,123
