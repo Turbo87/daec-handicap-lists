@@ -245,9 +245,11 @@ expression: html
                     <span class="glider-type">JS3 RES 18m <span class="sep">|</span></span>
                     <span class="glider-type">JS3 TJ 18m <span class="sep">|</span></span>
                     <span class="glider-type">Ventus 3 18m <span class="sep">|</span></span>
+                    <span class="glider-type">Ventus 3E Performance 18m <span class="sep">|</span></span>
                     <span class="glider-type">Ventus 3E Sport 18m <span class="sep">|</span></span>
                     <span class="glider-type">Ventus 3F 18m <span class="sep">|</span></span>
                     <span class="glider-type">Ventus 3M 18m <span class="sep">|</span></span>
+                    <span class="glider-type">Ventus 3T Performance 18m <span class="sep">|</span></span>
                     <span class="glider-type">Ventus 3T Sport 18m</span>
                 </td>
                 <td>122</td>
@@ -450,8 +452,10 @@ expression: html
                     <span class="glider-type">SZD-56-2 Diana 2 <span class="sep">|</span></span>
                     <span class="glider-type">SZD-56-2 Diana 2 FES <span class="sep">|</span></span>
                     <span class="glider-type">Ventus 3 15m <span class="sep">|</span></span>
+                    <span class="glider-type">Ventus 3E Performance 15m <span class="sep">|</span></span>
                     <span class="glider-type">Ventus 3E Sport 15m <span class="sep">|</span></span>
                     <span class="glider-type">Ventus 3F 15m <span class="sep">|</span></span>
+                    <span class="glider-type">Ventus 3T Performance 15m <span class="sep">|</span></span>
                     <span class="glider-type">Ventus 3T Sport 15m</span>
                 </td>
                 <td>116</td>

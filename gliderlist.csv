@@ -753,3 +753,7 @@ ID,Glider,Model,Manufacturer,Competition Class,Kind,Double Seater,Winglets,Exclu
 764,AK-X,AK-X,Akaflieg Karlsruhe,15,GL,,,,,,,,,,,,,,,,,114
 765,AS 35 Mi 20m,AS 35 Mi 20m,Alexander Schleicher,Open,MG,,,,,,,,,,,,,,,,,126
 766,AS 35 Mi 18m,AS 35 Mi 18m,Alexander Schleicher,18,MG,,,,,,,,,,,,,,,,,123
+9001,Ventus 3 18m,Ventus 3T Performance 18m,Schempp-Hirth,18,MG,,,,,,,,,,,,,,,,,122
+9002,Ventus 3 15m,Ventus 3T Performance 15m,Schempp-Hirth,15,MG,,,,,,,,,,,,,,,,,116
+9003,Ventus 3 18m,Ventus 3E Performance 18m,Schempp-Hirth,18,FG,,,,,x,,,,,,,,,,,,122
+9004,Ventus 3 15m,Ventus 3E Performance 15m,Schempp-Hirth,15,FG,,,,,,,,,,,,,,,,,116
