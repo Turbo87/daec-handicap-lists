@@ -151,7 +151,6 @@ expression: html
                   <span class="glider-type">Nimbus 3M 25.5m <span class="sep">|</span></span>
                   <span class="glider-type">Nimbus 3T 25.5m <span class="sep">|</span></span>
                   <span class="glider-type">Nimbus 4D (750 kg) <span class="sep">|</span></span>
-                  <span class="glider-type">Ventus 2 cxa <span class="sep">|</span></span>
                   <span class="glider-type">Ventus 2cxa 18m</span>
               </td>
               <td>0.937</td>
@@ -239,7 +238,6 @@ expression: html
             <tr>
               <td>
                   <span class="glider-type">ASH 31 Mi 18m <span class="sep">|</span></span>
-                  <span class="glider-type">Ventus 2 cxa <span class="sep">|</span></span>
                   <span class="glider-type">Ventus 2cxa 18m</span>
               </td>
               <td>0.983</td>
@@ -938,7 +936,6 @@ expression: html
               <span class="glider-type">Nimbus 3M 25.5m <span class="sep">|</span></span>
               <span class="glider-type">Nimbus 3T 25.5m <span class="sep">|</span></span>
               <span class="glider-type">Nimbus 4D (750 kg) <span class="sep">|</span></span>
-              <span class="glider-type">Ventus 2 cxa <span class="sep">|</span></span>
               <span class="glider-type">Ventus 2cxa 18m</span>
             </td>
             <td>118</td>
