@@ -6,7 +6,7 @@ expression: html
 <html lang="de">
 <head>
     <meta charset="UTF-8">
-    <title>DAeC Indexliste: DMSt 2026</title>
+    <title>DAeC Indexliste: DMSt 2027</title>
     <link href="https://fonts.googleapis.com/css?family=Domine" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css?family=Roboto:300,400" rel="stylesheet">
     <link href="styles.css" rel="stylesheet">
@@ -14,7 +14,7 @@ expression: html
 <body>
 <h1 class="header">
     <img src="dmst-logo.svg" class="logo">
-    DAeC Indexliste: DMSt 2026
+    DAeC Indexliste: DMSt 2027
 </h1>
 <table>
   <thead>
@@ -56,6 +56,7 @@ expression: html
                 <td>
                     <span class="glider-type">Antares 23E <span class="sep">|</span></span>
                     <span class="glider-type">Antares 23T <span class="sep">|</span></span>
+                    <span class="glider-type">AS 35 Mi 20m <span class="sep">|</span></span>
                     <span class="glider-type">JS1C 21m <span class="sep">|</span></span>
                     <span class="glider-type">JS1C TJ 21m <span class="sep">|</span></span>
                     <span class="glider-type">JS2 21m <span class="sep">|</span></span>
@@ -110,6 +111,7 @@ expression: html
                     <span class="glider-type">ASH 25 <span class="sep">|</span></span>
                     <span class="glider-type">ASH 25 E <span class="sep">|</span></span>
                     <span class="glider-type">ASH 25 M <span class="sep">|</span></span>
+                    <span class="glider-type">AT01 (Antares FES) <span class="sep">|</span></span>
                     <span class="glider-type">LAK-20M 26m <span class="sep">|</span></span>
                     <span class="glider-type">LAK-20T 26m <span class="sep">|</span></span>
                     <span class="glider-type">Nimbus 3 25.5m <span class="sep">|</span></span>
@@ -226,19 +228,29 @@ expression: html
         <table>
             <tr>
                 <td>
+                    <span class="glider-type">AS 35 Mi 18m</span>
+                </td>
+                <td>123</td>
+            </tr>
+            <tr>
+                <td>
                     <span class="glider-type">AS 33 18m <span class="sep">|</span></span>
                     <span class="glider-type">AS 33 Es 18m <span class="sep">|</span></span>
                     <span class="glider-type">AS 33 Me 18m <span class="sep">|</span></span>
                     <span class="glider-type">Diana 3 <span class="sep">|</span></span>
                     <span class="glider-type">Diana 3 FES <span class="sep">|</span></span>
+                    <span class="glider-type">Diana 4 ER <span class="sep">|</span></span>
                     <span class="glider-type">JS3 18m <span class="sep">|</span></span>
+                    <span class="glider-type">JS3 FES 18m <span class="sep">|</span></span>
                     <span class="glider-type">JS3 RES 18m <span class="sep">|</span></span>
                     <span class="glider-type">JS3 TJ 18m <span class="sep">|</span></span>
                     <span class="glider-type">Ventus 3 18m <span class="sep">|</span></span>
-                    <span class="glider-type">Ventus 3E 18m <span class="sep">|</span></span>
+                    <span class="glider-type">Ventus 3E Performance 18m <span class="sep">|</span></span>
+                    <span class="glider-type">Ventus 3E Sport 18m <span class="sep">|</span></span>
                     <span class="glider-type">Ventus 3F 18m <span class="sep">|</span></span>
                     <span class="glider-type">Ventus 3M 18m <span class="sep">|</span></span>
-                    <span class="glider-type">Ventus 3T 18m</span>
+                    <span class="glider-type">Ventus 3T Performance 18m <span class="sep">|</span></span>
+                    <span class="glider-type">Ventus 3T Sport 18m</span>
                 </td>
                 <td>122</td>
             </tr>
@@ -251,9 +263,9 @@ expression: html
                     <span class="glider-type">JS1 18m <span class="sep">|</span></span>
                     <span class="glider-type">JS1 TJ 18m <span class="sep">|</span></span>
                     <span class="glider-type">JS2 18m <span class="sep">|</span></span>
-                    <span class="glider-type">Ventus 2 cxa <span class="sep">|</span></span>
                     <span class="glider-type">Ventus 2cxa 18m <span class="sep">|</span></span>
-                    <span class="glider-type">Ventus 2cxa FES 18m</span>
+                    <span class="glider-type">Ventus 2cxa FES 18m <span class="sep">|</span></span>
+                    <span class="glider-type">Ventus 2cxaT 18m</span>
                 </td>
                 <td>121</td>
             </tr>
@@ -285,6 +297,7 @@ expression: html
                     <span class="glider-type">HpH 304 S Shark <span class="sep">|</span></span>
                     <span class="glider-type">HpH 304 SJ Shark <span class="sep">|</span></span>
                     <span class="glider-type">LAK-17A 18m <span class="sep">|</span></span>
+                    <span class="glider-type">LAK-17A FES 18m <span class="sep">|</span></span>
                     <span class="glider-type">LAK-17A T 18m <span class="sep">|</span></span>
                     <span class="glider-type">LAK-17B 18m <span class="sep">|</span></span>
                     <span class="glider-type">LAK-17B FES 18m <span class="sep">|</span></span>
@@ -332,11 +345,13 @@ expression: html
                     <span class="glider-type">ASW 28 B 18m <span class="sep">|</span></span>
                     <span class="glider-type">ASW 28 E 18m <span class="sep">|</span></span>
                     <span class="glider-type">Discus 2c 18m <span class="sep">|</span></span>
+                    <span class="glider-type">Discus 2c DLR 18m <span class="sep">|</span></span>
                     <span class="glider-type">Discus 2cFES 18m <span class="sep">|</span></span>
                     <span class="glider-type">Discus 2cT 18m <span class="sep">|</span></span>
                     <span class="glider-type">LAK-19 18m <span class="sep">|</span></span>
                     <span class="glider-type">LAK-19 T 18m <span class="sep">|</span></span>
                     <span class="glider-type">LS 8 18m <span class="sep">|</span></span>
+                    <span class="glider-type">LS 8 18m Jet <span class="sep">|</span></span>
                     <span class="glider-type">LS 8e 18m <span class="sep">|</span></span>
                     <span class="glider-type">LS 8T 18m <span class="sep">|</span></span>
                     <span class="glider-type">Ventus a 16.6m</span>
@@ -428,15 +443,20 @@ expression: html
                     <span class="glider-type">AS 33 15m <span class="sep">|</span></span>
                     <span class="glider-type">AS 33 Es 15m <span class="sep">|</span></span>
                     <span class="glider-type">AS 33 Me 15m <span class="sep">|</span></span>
+                    <span class="glider-type">GP 15 E Jeta <span class="sep">|</span></span>
+                    <span class="glider-type">GP 15 SE Jeta <span class="sep">|</span></span>
                     <span class="glider-type">JS3 15m <span class="sep">|</span></span>
+                    <span class="glider-type">JS3 FES 15m <span class="sep">|</span></span>
                     <span class="glider-type">JS3 RES 15m <span class="sep">|</span></span>
                     <span class="glider-type">JS3 TJ 15m <span class="sep">|</span></span>
                     <span class="glider-type">SZD-56-2 Diana 2 <span class="sep">|</span></span>
                     <span class="glider-type">SZD-56-2 Diana 2 FES <span class="sep">|</span></span>
                     <span class="glider-type">Ventus 3 15m <span class="sep">|</span></span>
+                    <span class="glider-type">Ventus 3E Performance 15m <span class="sep">|</span></span>
+                    <span class="glider-type">Ventus 3E Sport 15m <span class="sep">|</span></span>
                     <span class="glider-type">Ventus 3F 15m <span class="sep">|</span></span>
-                    <span class="glider-type">Ventus 3M 15m <span class="sep">|</span></span>
-                    <span class="glider-type">Ventus 3T 15m</span>
+                    <span class="glider-type">Ventus 3T Performance 15m <span class="sep">|</span></span>
+                    <span class="glider-type">Ventus 3T Sport 15m</span>
                 </td>
                 <td>116</td>
             </tr>
@@ -444,12 +464,14 @@ expression: html
                 <td>
                     <span class="glider-type">Ventus 2a <span class="sep">|</span></span>
                     <span class="glider-type">Ventus 2ax <span class="sep">|</span></span>
-                    <span class="glider-type">Ventus 2cxa 15m</span>
+                    <span class="glider-type">Ventus 2cxa 15m <span class="sep">|</span></span>
+                    <span class="glider-type">Ventus 2cxaT 15m</span>
                 </td>
                 <td>115</td>
             </tr>
             <tr>
                 <td>
+                    <span class="glider-type">AK-X <span class="sep">|</span></span>
                     <span class="glider-type">ASG 29 15m <span class="sep">|</span></span>
                     <span class="glider-type">ASG 29 E 15m <span class="sep">|</span></span>
                     <span class="glider-type">ASG 29 Es 15m <span class="sep">|</span></span>
@@ -473,6 +495,7 @@ expression: html
                     <span class="glider-type">DG 808C 15m <span class="sep">|</span></span>
                     <span class="glider-type">DG 808S 15m <span class="sep">|</span></span>
                     <span class="glider-type">LAK-17A 15m <span class="sep">|</span></span>
+                    <span class="glider-type">LAK-17A FES 15m <span class="sep">|</span></span>
                     <span class="glider-type">LAK-17A T 15m <span class="sep">|</span></span>
                     <span class="glider-type">LAK-17B 15m <span class="sep">|</span></span>
                     <span class="glider-type">LAK-17B FES 15m <span class="sep">|</span></span>
@@ -529,6 +552,8 @@ expression: html
                     <span class="glider-type">ASW 20 Top 15m <span class="sep">|</span></span>
                     <span class="glider-type">fs 32 <span class="sep">|</span></span>
                     <span class="glider-type">LS 3 WL <span class="sep">|</span></span>
+                    <span class="glider-type">Marske Pioneer IV 15M <span class="sep">|</span></span>
+                    <span class="glider-type">Mosquito WL <span class="sep">|</span></span>
                     <span class="glider-type">SB 11</span>
                 </td>
                 <td>108</td>
@@ -546,7 +571,8 @@ expression: html
             </tr>
             <tr>
                 <td>
-                    <span class="glider-type">D 40</span>
+                    <span class="glider-type">D 40 <span class="sep">|</span></span>
+                    <span class="glider-type">Marske Pioneer IV Prototype 15M</span>
                 </td>
                 <td>106</td>
             </tr>
@@ -554,7 +580,8 @@ expression: html
                 <td>
                     <span class="glider-type">Applebay Zuni II <span class="sep">|</span></span>
                     <span class="glider-type">CB-15 Crystal <span class="sep">|</span></span>
-                    <span class="glider-type">G 104 Speed Astir 2</span>
+                    <span class="glider-type">G 104 Speed Astir 2 <span class="sep">|</span></span>
+                    <span class="glider-type">Marske Pioneer III</span>
                 </td>
                 <td>105</td>
             </tr>
@@ -579,6 +606,8 @@ expression: html
             </tr>
             <tr>
                 <td>
+                    <span class="glider-type">1COMET Electric <span class="sep">|</span></span>
+                    <span class="glider-type">Albastar AS 15 m <span class="sep">|</span></span>
                     <span class="glider-type">Vuk-T</span>
                 </td>
                 <td>98</td>
@@ -590,6 +619,7 @@ expression: html
             <tr>
                 <td>
                     <span class="glider-type">Discus 2a <span class="sep">|</span></span>
+                    <span class="glider-type">LS 8 Jet neo <span class="sep">|</span></span>
                     <span class="glider-type">LS 8 neo <span class="sep">|</span></span>
                     <span class="glider-type">LS 8e neo <span class="sep">|</span></span>
                     <span class="glider-type">LS 8T neo</span>
@@ -603,6 +633,7 @@ expression: html
                     <span class="glider-type">ASW 28 B <span class="sep">|</span></span>
                     <span class="glider-type">ASW 28 E <span class="sep">|</span></span>
                     <span class="glider-type">Discus 2b <span class="sep">|</span></span>
+                    <span class="glider-type">Discus 2bFES <span class="sep">|</span></span>
                     <span class="glider-type">Discus 2c 15m <span class="sep">|</span></span>
                     <span class="glider-type">Discus 2cFES 15m <span class="sep">|</span></span>
                     <span class="glider-type">Discus 2cT 15m <span class="sep">|</span></span>
@@ -612,6 +643,7 @@ expression: html
                     <span class="glider-type">LAK-19 T 15m <span class="sep">|</span></span>
                     <span class="glider-type">LS 7 neo <span class="sep">|</span></span>
                     <span class="glider-type">LS 8 <span class="sep">|</span></span>
+                    <span class="glider-type">LS 8 Jet <span class="sep">|</span></span>
                     <span class="glider-type">LS 8T</span>
                 </td>
                 <td>108</td>
@@ -740,6 +772,7 @@ expression: html
                     <span class="glider-type">SZD-41 Jantar Std. T <span class="sep">|</span></span>
                     <span class="glider-type">SZD-48 Jantar Std. 2 <span class="sep">|</span></span>
                     <span class="glider-type">SZD-48-3 Jantar Std. 3 <span class="sep">|</span></span>
+                    <span class="glider-type">SZD-52-3 Krokus S <span class="sep">|</span></span>
                     <span class="glider-type">SZD-59 15m</span>
                 </td>
                 <td>100</td>
@@ -785,6 +818,7 @@ expression: html
             </tr>
             <tr>
                 <td>
+                    <span class="glider-type">CARMAM JP 15-36 <span class="sep">|</span></span>
                     <span class="glider-type">Club Libelle <span class="sep">|</span></span>
                     <span class="glider-type">E-Birdy <span class="sep">|</span></span>
                     <span class="glider-type">Elfe S3 <span class="sep">|</span></span>
@@ -809,6 +843,7 @@ expression: html
             </tr>
             <tr>
                 <td>
+                    <span class="glider-type">CARMAM JP 15-34 <span class="sep">|</span></span>
                     <span class="glider-type">Elfe FG <span class="sep">|</span></span>
                     <span class="glider-type">G 102 Astir CS Top <span class="sep">|</span></span>
                     <span class="glider-type">Phöbus A <span class="sep">|</span></span>
@@ -847,6 +882,7 @@ expression: html
             </tr>
             <tr>
                 <td>
+                    <span class="glider-type">Edelweiss C.30 <span class="sep">|</span></span>
                     <span class="glider-type">Std. Austria SH 1 <span class="sep">|</span></span>
                     <span class="glider-type">SZD-51 Junior <span class="sep">|</span></span>
                     <span class="glider-type">Zugvogel IIIb</span>
@@ -856,6 +892,7 @@ expression: html
             <tr>
                 <td>
                     <span class="glider-type">ASK 18 <span class="sep">|</span></span>
+                    <span class="glider-type">Breguet 904 S <span class="sep">|</span></span>
                     <span class="glider-type">Geier <span class="sep">|</span></span>
                     <span class="glider-type">H-101 Salto <span class="sep">|</span></span>
                     <span class="glider-type">Phoenix <span class="sep">|</span></span>
@@ -864,6 +901,7 @@ expression: html
                     <span class="glider-type">SB 5e <span class="sep">|</span></span>
                     <span class="glider-type">SF 27 B <span class="sep">|</span></span>
                     <span class="glider-type">Std. Austria SH <span class="sep">|</span></span>
+                    <span class="glider-type">Swift 3 Electric <span class="sep">|</span></span>
                     <span class="glider-type">SZD-24 Foka 4 <span class="sep">|</span></span>
                     <span class="glider-type">SZD-32 Foka 5 <span class="sep">|</span></span>
                     <span class="glider-type">Zugvogel IIIa</span>
@@ -872,8 +910,17 @@ expression: html
             </tr>
             <tr>
                 <td>
+                    <span class="glider-type">GFW 4</span>
+                </td>
+                <td>87</td>
+            </tr>
+            <tr>
+                <td>
                     <span class="glider-type">Greif 2 <span class="sep">|</span></span>
+                    <span class="glider-type">Let L-33 <span class="sep">|</span></span>
                     <span class="glider-type">M-25 <span class="sep">|</span></span>
+                    <span class="glider-type">M-28 Orlik <span class="sep">|</span></span>
+                    <span class="glider-type">M-35 Orlik <span class="sep">|</span></span>
                     <span class="glider-type">Pilatus B4 FG <span class="sep">|</span></span>
                     <span class="glider-type">SB 5a <span class="sep">|</span></span>
                     <span class="glider-type">SB 5b <span class="sep">|</span></span>
@@ -885,6 +932,7 @@ expression: html
                     <span class="glider-type">Solo L 33 <span class="sep">|</span></span>
                     <span class="glider-type">Std. Austria <span class="sep">|</span></span>
                     <span class="glider-type">SZD-30 Pirat <span class="sep">|</span></span>
+                    <span class="glider-type">TST-3 Alpin T <span class="sep">|</span></span>
                     <span class="glider-type">VT-116 Orlik 2 <span class="sep">|</span></span>
                     <span class="glider-type">VT-16 Orlik <span class="sep">|</span></span>
                     <span class="glider-type">Wassmer WA-26 <span class="sep">|</span></span>
@@ -898,8 +946,10 @@ expression: html
             <tr>
                 <td>
                     <span class="glider-type">Briegleb BG-12/16 <span class="sep">|</span></span>
+                    <span class="glider-type">EoN Olympia 463 <span class="sep">|</span></span>
                     <span class="glider-type">K 10 <span class="sep">|</span></span>
                     <span class="glider-type">Ka 6 E <span class="sep">|</span></span>
+                    <span class="glider-type">Mg 23 SL <span class="sep">|</span></span>
                     <span class="glider-type">PW 5 <span class="sep">|</span></span>
                     <span class="glider-type">Schweizer SGS 1-34 <span class="sep">|</span></span>
                     <span class="glider-type">SparrowHawk</span>
@@ -954,8 +1004,13 @@ expression: html
                     <span class="glider-type">LCF 2 <span class="sep">|</span></span>
                     <span class="glider-type">Reiher III <span class="sep">|</span></span>
                     <span class="glider-type">Schweizer SGS 1-21 <span class="sep">|</span></span>
+                    <span class="glider-type">Spyr V <span class="sep">|</span></span>
                     <span class="glider-type">SZD-12 Mucha 100 <span class="sep">|</span></span>
-                    <span class="glider-type">Weihe 50</span>
+                    <span class="glider-type">VMA.200 Milan <span class="sep">|</span></span>
+                    <span class="glider-type">Weihe 50 <span class="sep">|</span></span>
+                    <span class="glider-type">Z-125 Šohaj 2 <span class="sep">|</span></span>
+                    <span class="glider-type">Z-25 Šohaj 1 <span class="sep">|</span></span>
+                    <span class="glider-type">Z-425 Šohaj 3</span>
                 </td>
                 <td>80</td>
             </tr>
@@ -968,9 +1023,13 @@ expression: html
             </tr>
             <tr>
                 <td>
+                    <span class="glider-type">A60 Fauconne <span class="sep">|</span></span>
+                    <span class="glider-type">Breguet 900 S <span class="sep">|</span></span>
                     <span class="glider-type">KW-1 <span class="sep">|</span></span>
                     <span class="glider-type">L-Spatz <span class="sep">|</span></span>
-                    <span class="glider-type">Lunak LF 107</span>
+                    <span class="glider-type">Lunak LF 107 <span class="sep">|</span></span>
+                    <span class="glider-type">SZD-15 Sroka <span class="sep">|</span></span>
+                    <span class="glider-type">TST-13 Junior</span>
                 </td>
                 <td>78</td>
             </tr>
@@ -1006,18 +1065,34 @@ expression: html
             </tr>
             <tr>
                 <td>
+                    <span class="glider-type">AV.22 <span class="sep">|</span></span>
                     <span class="glider-type">AV.36 <span class="sep">|</span></span>
+                    <span class="glider-type">Monerai S <span class="sep">|</span></span>
                     <span class="glider-type">RF 4 <span class="sep">|</span></span>
                     <span class="glider-type">SF 36 <span class="sep">|</span></span>
-                    <span class="glider-type">Spatz 13m</span>
+                    <span class="glider-type">Spatz 13m <span class="sep">|</span></span>
+                    <span class="glider-type">Wassmer WA-21</span>
                 </td>
                 <td>74</td>
+            </tr>
+            <tr>
+                <td>
+                    <span class="glider-type">Wassmer WA-30</span>
+                </td>
+                <td>72</td>
             </tr>
             <tr>
                 <td>
                     <span class="glider-type">Briegleb BG-6</span>
                 </td>
                 <td>71</td>
+            </tr>
+            <tr>
+                <td>
+                    <span class="glider-type">Castel C-310P <span class="sep">|</span></span>
+                    <span class="glider-type">LF-109 Pionýr</span>
+                </td>
+                <td>70</td>
             </tr>
             <tr>
                 <td>
@@ -1034,7 +1109,14 @@ expression: html
             </tr>
             <tr>
                 <td>
+                    <span class="glider-type">Moswey III</span>
+                </td>
+                <td>66</td>
+            </tr>
+            <tr>
+                <td>
                     <span class="glider-type">ES-56 Nymph <span class="sep">|</span></span>
+                    <span class="glider-type">Hall Cherokee II <span class="sep">|</span></span>
                     <span class="glider-type">Mü 13 E Bergfalke I <span class="sep">|</span></span>
                     <span class="glider-type">Song</span>
                 </td>
@@ -1042,11 +1124,14 @@ expression: html
             </tr>
             <tr>
                 <td>
+                    <span class="glider-type">Chilton Olympia <span class="sep">|</span></span>
                     <span class="glider-type">Mü 17 <span class="sep">|</span></span>
+                    <span class="glider-type">Nord 2000 <span class="sep">|</span></span>
                     <span class="glider-type">Olympia Meise <span class="sep">|</span></span>
                     <span class="glider-type">Stratos 2e <span class="sep">|</span></span>
                     <span class="glider-type">Stratos 300 <span class="sep">|</span></span>
-                    <span class="glider-type">WLM-1</span>
+                    <span class="glider-type">WLM-1 <span class="sep">|</span></span>
+                    <span class="glider-type">Woodstock One</span>
                 </td>
                 <td>64</td>
             </tr>
@@ -1081,16 +1166,42 @@ expression: html
             </tr>
             <tr>
                 <td>
+                    <span class="glider-type">Carbon Dragon</span>
+                </td>
+                <td>59</td>
+            </tr>
+            <tr>
+                <td>
+                    <span class="glider-type">Schweizer SGU 1-20</span>
+                </td>
+                <td>58</td>
+            </tr>
+            <tr>
+                <td>
+                    <span class="glider-type">Marske Monarch G</span>
+                </td>
+                <td>56</td>
+            </tr>
+            <tr>
+                <td>
                     <span class="glider-type">Cumulus CU IIf <span class="sep">|</span></span>
                     <span class="glider-type">Grunau Baby <span class="sep">|</span></span>
+                    <span class="glider-type">Gö-1 <span class="sep">|</span></span>
                     <span class="glider-type">Gö-4 <span class="sep">|</span></span>
                     <span class="glider-type">Ka 1 <span class="sep">|</span></span>
                     <span class="glider-type">Ka 3 <span class="sep">|</span></span>
                     <span class="glider-type">Robinson JR-V <span class="sep">|</span></span>
                     <span class="glider-type">Schweizer SGU 1-19 <span class="sep">|</span></span>
-                    <span class="glider-type">Slingsby T.30 Prefect</span>
+                    <span class="glider-type">Slingsby T.30 Prefect <span class="sep">|</span></span>
+                    <span class="glider-type">SVC Mačka</span>
                 </td>
                 <td>54</td>
+            </tr>
+            <tr>
+                <td>
+                    <span class="glider-type">Marske Monarch E</span>
+                </td>
+                <td>53</td>
             </tr>
             <tr>
                 <td>
@@ -1100,15 +1211,36 @@ expression: html
             </tr>
             <tr>
                 <td>
-                    <span class="glider-type">Franklin PS-2</span>
+                    <span class="glider-type">Franklin PS-2 <span class="sep">|</span></span>
+                    <span class="glider-type">ULF-2</span>
                 </td>
                 <td>50</td>
             </tr>
             <tr>
                 <td>
+                    <span class="glider-type">Hols der Teufel <span class="sep">|</span></span>
                     <span class="glider-type">PW 2</span>
                 </td>
                 <td>47</td>
+            </tr>
+            <tr>
+                <td>
+                    <span class="glider-type">Super Floater <span class="sep">|</span></span>
+                    <span class="glider-type">ULF-1</span>
+                </td>
+                <td>45</td>
+            </tr>
+            <tr>
+                <td>
+                    <span class="glider-type">DFS Zögling</span>
+                </td>
+                <td>25</td>
+            </tr>
+            <tr>
+                <td>
+                    <span class="glider-type">SG 38</span>
+                </td>
+                <td>22</td>
             </tr>
         </table>
     
@@ -1129,7 +1261,8 @@ expression: html
             </tr>
             <tr>
                 <td>
-                    <span class="glider-type">HpH 304 TS Twin Shark</span>
+                    <span class="glider-type">HpH 304 TS Twin Shark <span class="sep">|</span></span>
+                    <span class="glider-type">HpH 304 TS Twin Shark FES</span>
                 </td>
                 <td>119</td>
             </tr>
@@ -1290,7 +1423,8 @@ expression: html
             <tr>
                 <td>
                     <span class="glider-type">PW 6 <span class="sep">|</span></span>
-                    <span class="glider-type">SF 34 FG</span>
+                    <span class="glider-type">SF 34 FG <span class="sep">|</span></span>
+                    <span class="glider-type">SNC-34 Alliance</span>
                 </td>
                 <td>86</td>
             </tr>
@@ -1331,7 +1465,9 @@ expression: html
                     <span class="glider-type">L-13 Blaník <span class="sep">|</span></span>
                     <span class="glider-type">L23 SuperBlanik <span class="sep">|</span></span>
                     <span class="glider-type">Lambada UFM-15 <span class="sep">|</span></span>
+                    <span class="glider-type">Nhapecan II <span class="sep">|</span></span>
                     <span class="glider-type">Pipistrel Sinus <span class="sep">|</span></span>
+                    <span class="glider-type">RF 5 B <span class="sep">|</span></span>
                     <span class="glider-type">RF-10 <span class="sep">|</span></span>
                     <span class="glider-type">RF-5B <span class="sep">|</span></span>
                     <span class="glider-type">SF 28 A <span class="sep">|</span></span>
@@ -1390,12 +1526,15 @@ expression: html
             </tr>
             <tr>
                 <td>
+                    <span class="glider-type">AMT-200 Super Ximango <span class="sep">|</span></span>
+                    <span class="glider-type">Sonex Xenos <span class="sep">|</span></span>
                     <span class="glider-type">Taifun 17e</span>
                 </td>
                 <td>70</td>
             </tr>
             <tr>
                 <td>
+                    <span class="glider-type">Caudron C.800 <span class="sep">|</span></span>
                     <span class="glider-type">Dimona <span class="sep">|</span></span>
                     <span class="glider-type">G 109 <span class="sep">|</span></span>
                     <span class="glider-type">H36 Dimona <span class="sep">|</span></span>
@@ -1419,6 +1558,24 @@ expression: html
             </tr>
             <tr>
                 <td>
+                    <span class="glider-type">Rubik R-11b Cimbora</span>
+                </td>
+                <td>62</td>
+            </tr>
+            <tr>
+                <td>
+                    <span class="glider-type">SF 25A Falke</span>
+                </td>
+                <td>60</td>
+            </tr>
+            <tr>
+                <td>
+                    <span class="glider-type">Neiva B Monitor</span>
+                </td>
+                <td>55</td>
+            </tr>
+            <tr>
+                <td>
                     <span class="glider-type">Doppelraab <span class="sep">|</span></span>
                     <span class="glider-type">Ka 4 Rhönlerche II <span class="sep">|</span></span>
                     <span class="glider-type">Schweizer SGS 2-33 <span class="sep">|</span></span>
@@ -1430,9 +1587,21 @@ expression: html
             </tr>
             <tr>
                 <td>
+                    <span class="glider-type">Schweizer SGS 2-8</span>
+                </td>
+                <td>52</td>
+            </tr>
+            <tr>
+                <td>
                     <span class="glider-type">Schweizer SGU 2-22</span>
                 </td>
                 <td>50</td>
+            </tr>
+            <tr>
+                <td>
+                    <span class="glider-type">2G</span>
+                </td>
+                <td>47</td>
             </tr>
         </table>
     
