@@ -5,7 +5,7 @@ ID,Glider,Model,Manufacturer,Competition Class,Kind,Double Seater,Winglets,Exclu
 4,JS3 15m,JS3 TJ 15m,Jonker Sailplanes,15,MG,,,,,,116,116,116,116,114,114,116,116,116,116,116,116
 5,Ventus 3 15m,Ventus 3 15m,Schempp-Hirth,15,GL,,,,,,116,116,116,116,114,114,116,116,116,116,116,116
 6,Ventus 3 15m,Ventus 3F 15m,Schempp-Hirth,15,FG,,,,,,116,116,116,116,114,114,116,116,116,116,116,116
-8,Ventus 3 15m,Ventus 3T 15m,Schempp-Hirth,15,MG,,,,,,116,116,116,116,114,114,116,116,116,116,116,116
+8,Ventus 3 15m,Ventus 3T Sport 15m,Schempp-Hirth,15,MG,,,,,,116,116,116,116,114,114,116,116,116,116,116,116
 9,ASG 29 15m,ASG 29 15m,Alexander Schleicher,15,GL,,,,,,114,114,116,114,114,114,114,114,114,114,114,114
 10,ASG 29 15m,ASG 29 E 15m,Alexander Schleicher,15,MG,,,,,,114,114,116,114,114,114,114,114,114,114,114,114
 11,ASG 29 15m,ASG 29 Es 15m,Alexander Schleicher,15,MG,,,,,,114,114,116,114,114,114,114,114,114,114,114,114
@@ -64,7 +64,7 @@ ID,Glider,Model,Manufacturer,Competition Class,Kind,Double Seater,Winglets,Exclu
 66,Ventus 3 18m,Ventus 3 18m,Schempp-Hirth,18,GL,,,,,,121,121,121,121,119,119,122,122,122,122,122,122
 67,Ventus 3 18m,Ventus 3F 18m,Schempp-Hirth,18,FG,,,,,,121,121,121,121,119,119,122,122,122,122,122,122
 68,Ventus 3 18m,Ventus 3M 18m,Schempp-Hirth,18,MG,,,,,x,121,121,121,121,119,119,122,122,122,122,122,122
-69,Ventus 3 18m,Ventus 3T 18m,Schempp-Hirth,18,MG,,,,,,121,121,121,121,119,119,122,122,122,122,122,122
+69,Ventus 3 18m,Ventus 3T Sport 18m,Schempp-Hirth,18,MG,,,,,,121,121,121,121,119,119,122,122,122,122,122,122
 70,ASG 29 18m,ASG 29 18m,Alexander Schleicher,18,GL,,,,,,119,119,121,119,119,119,121,121,121,121,121,121
 71,ASG 29 18m,ASG 29 E 18m,Alexander Schleicher,18,MG,,,,,,119,119,121,119,119,119,121,121,121,121,121,121
 72,ASG 29 18m,ASG 29 Es 18m,Alexander Schleicher,18,MG,,,,,,119,119,121,119,119,119,121,121,121,121,121,121
@@ -646,7 +646,7 @@ ID,Glider,Model,Manufacturer,Competition Class,Kind,Double Seater,Winglets,Exclu
 657,Schreder HP-18,Schreder HP-18,Richard Schreder,Club,GL,,,,,,100,100,100,100,100,100,101,101,101,101,101,101
 658,AN 66B,AN 66B,Neukom,18,GL,,,,,,108,108,108,108,108,108,108,108,108,108,108,108
 659,Franklin PS-2,Franklin PS-2,Franklin,Club,GL,,,,x,,50,50,50,50,50,50,50,50,50,50,50,50
-660,Ventus 3 18m,Ventus 3E 18m,Schempp-Hirth,18,FG,,,,,x,121,121,121,121,119,119,122,122,122,122,122,122
+660,Ventus 3 18m,Ventus 3E Sport 18m,Schempp-Hirth,18,FG,,,,,x,121,121,121,121,119,119,122,122,122,122,122,122
 661,Lehrmeister FES-530,Lehrmeister FES-530,Lommatzsch,Double,GL,x,,,x,,74,74,74,74,74,74,74,74,74,74,74,74
 662,ASW 28 18m,ASW 28 B 18m,Alexander Schleicher,18,GL,,,,,,114,114,116,114,114,114,113,114,114,114,114,114
 663,ASW 28,ASW 28 B,Alexander Schleicher,Standard,GL,,,,,,108,108,108,108,108,108,108,108,108,108,108,108
@@ -677,7 +677,7 @@ ID,Glider,Model,Manufacturer,Competition Class,Kind,Double Seater,Winglets,Exclu
 688,DFS Zögling,DFS Zögling,DFS,Club,GL,,,,x,,,,,,,,,,,,,25
 689,SG 38,SG 38,DFS,Club,GL,,,,x,,,,,,,,,,,,,22
 690,AV.22,AV.22,Fauvel,Club,GL,x,,,x,,,,,,,,,,,,,74
-691,Ventus 3 15m,Ventus 3E 15m,Schempp-Hirth,15,FG,,,,,,,,,,,,,,,,,116
+691,Ventus 3 15m,Ventus 3E Sport 15m,Schempp-Hirth,15,FG,,,,,,,,,,,,,,,,,116
 692,Marske Pioneer IV 15M,Marske Pioneer IV Prototype 15M,Marske Aircraft,15,GL,,,,,,,,,,,,,,,,,106
 693,Marske Monarch E,Marske Monarch E,Marske Aircraft,Club,GL,,,,,,,,,,,,,,,,,53
 694,Super Floater,Super Floater,US Aviation,Club,GL,,,,,,,,,,,,,,,,,45
