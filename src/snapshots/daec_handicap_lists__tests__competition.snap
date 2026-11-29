@@ -6,7 +6,7 @@ expression: html
 <html lang="de">
 <head>
   <meta charset="UTF-8">
-  <title>DAeC Indexliste: Wettbewerb 2026</title>
+  <title>DAeC Indexliste: Wettbewerb 2027</title>
   <link href="https://fonts.googleapis.com/css?family=Domine&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css?family=Roboto:300,400&display=swap" rel="stylesheet">
   <link href="styles.css" rel="stylesheet">
@@ -14,7 +14,7 @@ expression: html
 <body>
 <h1 class="header">
   <img src="daec-logo.svg" class="logo">
-  DAeC Indexliste: Wettbewerb 2026
+  DAeC Indexliste: Wettbewerb 2027
 </h1>
 <table>
   <thead>
@@ -94,6 +94,7 @@ expression: html
                   <span class="glider-type">AS 33 Me 18m <span class="sep">|</span></span>
                   <span class="glider-type">ASH 25 EB 28 <span class="sep">|</span></span>
                   <span class="glider-type">ASW 22 BLE (810 kg) <span class="sep">|</span></span>
+                  <span class="glider-type">Diana 4 ER <span class="sep">|</span></span>
                   <span class="glider-type">Diana-3 <span class="sep">|</span></span>
                   <span class="glider-type">JS3 18m <span class="sep">|</span></span>
                   <span class="glider-type">JS3 RES 18m <span class="sep">|</span></span>
@@ -151,7 +152,6 @@ expression: html
                   <span class="glider-type">Nimbus 3M 25.5m <span class="sep">|</span></span>
                   <span class="glider-type">Nimbus 3T 25.5m <span class="sep">|</span></span>
                   <span class="glider-type">Nimbus 4D (750 kg) <span class="sep">|</span></span>
-                  <span class="glider-type">Ventus 2 cxa <span class="sep">|</span></span>
                   <span class="glider-type">Ventus 2cxa 18m</span>
               </td>
               <td>0.937</td>
@@ -208,6 +208,7 @@ expression: html
                   <span class="glider-type">AS 33 18m <span class="sep">|</span></span>
                   <span class="glider-type">AS 33 Es 18m <span class="sep">|</span></span>
                   <span class="glider-type">AS 33 Me 18m <span class="sep">|</span></span>
+                  <span class="glider-type">Diana 4 ER <span class="sep">|</span></span>
                   <span class="glider-type">Diana-3 <span class="sep">|</span></span>
                   <span class="glider-type">JS3 18m <span class="sep">|</span></span>
                   <span class="glider-type">JS3 RES 18m <span class="sep">|</span></span>
@@ -239,7 +240,6 @@ expression: html
             <tr>
               <td>
                   <span class="glider-type">ASH 31 Mi 18m <span class="sep">|</span></span>
-                  <span class="glider-type">Ventus 2 cxa <span class="sep">|</span></span>
                   <span class="glider-type">Ventus 2cxa 18m</span>
               </td>
               <td>0.983</td>
@@ -295,16 +295,9 @@ expression: html
             <tr>
               <td>
                   <span class="glider-type">AS 34 Me 18m <span class="sep">|</span></span>
-                  <span class="glider-type">ASW 28 18m <span class="sep">|</span></span>
-                  <span class="glider-type">ASW 28 E 18m <span class="sep">|</span></span>
-                  <span class="glider-type">Discus 2c 18m <span class="sep">|</span></span>
-                  <span class="glider-type">Discus 2cT 18m <span class="sep">|</span></span>
                   <span class="glider-type">LAK-19 18m <span class="sep">|</span></span>
                   <span class="glider-type">LAK-19 T 18m <span class="sep">|</span></span>
                   <span class="glider-type">LS 6 17.5m <span class="sep">|</span></span>
-                  <span class="glider-type">LS 8 18m (575 kg) <span class="sep">|</span></span>
-                  <span class="glider-type">LS 8 Jet 18m (575 kg) <span class="sep">|</span></span>
-                  <span class="glider-type">LS 8T 18m (575 kg) <span class="sep">|</span></span>
                   <span class="glider-type">LS 9 <span class="sep">|</span></span>
                   <span class="glider-type">SZD-56-2 Diana 2 <span class="sep">|</span></span>
                   <span class="glider-type">Ventus c 18m <span class="sep">|</span></span>
@@ -318,14 +311,16 @@ expression: html
                   <span class="glider-type">AS 33 15m <span class="sep">|</span></span>
                   <span class="glider-type">AS 33 Es 15m <span class="sep">|</span></span>
                   <span class="glider-type">AS 33 Me 15m <span class="sep">|</span></span>
-                  <span class="glider-type">Discus 2cFES 18m <span class="sep">|</span></span>
+                  <span class="glider-type">ASW 28 18m <span class="sep">|</span></span>
+                  <span class="glider-type">ASW 28 E 18m <span class="sep">|</span></span>
+                  <span class="glider-type">Discus 2c 18m <span class="sep">|</span></span>
+                  <span class="glider-type">Discus 2cT 18m <span class="sep">|</span></span>
                   <span class="glider-type">JS3 15m <span class="sep">|</span></span>
                   <span class="glider-type">JS3 RES 15m <span class="sep">|</span></span>
                   <span class="glider-type">JS3 TJ 15m <span class="sep">|</span></span>
-                  <span class="glider-type">LS 8 18m (525 kg) <span class="sep">|</span></span>
-                  <span class="glider-type">LS 8 Jet 18m (525 kg) <span class="sep">|</span></span>
-                  <span class="glider-type">LS 8e 18m <span class="sep">|</span></span>
-                  <span class="glider-type">LS 8T 18m (525 kg) <span class="sep">|</span></span>
+                  <span class="glider-type">LS 8 18m (575 kg) <span class="sep">|</span></span>
+                  <span class="glider-type">LS 8 Jet 18m (575 kg) <span class="sep">|</span></span>
+                  <span class="glider-type">LS 8T 18m (575 kg) <span class="sep">|</span></span>
                   <span class="glider-type">SZD-56-2 Diana 2 FES <span class="sep">|</span></span>
                   <span class="glider-type">Ventus 2a <span class="sep">|</span></span>
                   <span class="glider-type">Ventus 2ax <span class="sep">|</span></span>
@@ -349,7 +344,12 @@ expression: html
                   <span class="glider-type">ASW 27-J <span class="sep">|</span></span>
                   <span class="glider-type">DG 600 17m <span class="sep">|</span></span>
                   <span class="glider-type">DG 600M 17m <span class="sep">|</span></span>
+                  <span class="glider-type">Discus 2cFES 18m <span class="sep">|</span></span>
                   <span class="glider-type">DuckHawk <span class="sep">|</span></span>
+                  <span class="glider-type">LS 8 18m (525 kg) <span class="sep">|</span></span>
+                  <span class="glider-type">LS 8 Jet 18m (525 kg) <span class="sep">|</span></span>
+                  <span class="glider-type">LS 8e 18m <span class="sep">|</span></span>
+                  <span class="glider-type">LS 8T 18m (525 kg) <span class="sep">|</span></span>
                   <span class="glider-type">Mü 31 <span class="sep">|</span></span>
                   <span class="glider-type">Ventus 2b <span class="sep">|</span></span>
                   <span class="glider-type">Ventus 2bx <span class="sep">|</span></span>
@@ -443,7 +443,6 @@ expression: html
                   <span class="glider-type">DG 800S 15m <span class="sep">|</span></span>
                   <span class="glider-type">DG 808C 15m <span class="sep">|</span></span>
                   <span class="glider-type">DG 808S 15m <span class="sep">|</span></span>
-                  <span class="glider-type">Discus 2a <span class="sep">|</span></span>
                   <span class="glider-type">LAK-17A 15m <span class="sep">|</span></span>
                   <span class="glider-type">LAK-17A T 15m <span class="sep">|</span></span>
                   <span class="glider-type">LAK-17B FES 15m <span class="sep">|</span></span>
@@ -463,10 +462,7 @@ expression: html
                   <span class="glider-type">ASW 20 B/C-J WL <span class="sep">|</span></span>
                   <span class="glider-type">DG 600 <span class="sep">|</span></span>
                   <span class="glider-type">DG 600M <span class="sep">|</span></span>
-                  <span class="glider-type">Discus 2b <span class="sep">|</span></span>
-                  <span class="glider-type">Discus 2c 15m <span class="sep">|</span></span>
-                  <span class="glider-type">Discus 2cT 15m <span class="sep">|</span></span>
-                  <span class="glider-type">Discus 2T <span class="sep">|</span></span>
+                  <span class="glider-type">Discus 2a <span class="sep">|</span></span>
                   <span class="glider-type">LAK-19 15m <span class="sep">|</span></span>
                   <span class="glider-type">LAK-19 T 15m <span class="sep">|</span></span>
                   <span class="glider-type">LS 6 <span class="sep">|</span></span>
@@ -492,7 +488,10 @@ expression: html
                   <span class="glider-type">ASW 20,F,L-J WL <span class="sep">|</span></span>
                   <span class="glider-type">ASW 28 <span class="sep">|</span></span>
                   <span class="glider-type">ASW 28 E <span class="sep">|</span></span>
-                  <span class="glider-type">Discus 2cFES 15m <span class="sep">|</span></span>
+                  <span class="glider-type">Discus 2b <span class="sep">|</span></span>
+                  <span class="glider-type">Discus 2c 15m <span class="sep">|</span></span>
+                  <span class="glider-type">Discus 2cT 15m <span class="sep">|</span></span>
+                  <span class="glider-type">Discus 2T <span class="sep">|</span></span>
                   <span class="glider-type">Discus a WL <span class="sep">|</span></span>
                   <span class="glider-type">fs 32 <span class="sep">|</span></span>
                   <span class="glider-type">Glasflügel 304 <span class="sep">|</span></span>
@@ -514,6 +513,8 @@ expression: html
                   <span class="glider-type">ASW 20,F,L-J <span class="sep">|</span></span>
                   <span class="glider-type">ASW 24 E WL <span class="sep">|</span></span>
                   <span class="glider-type">ASW 24 WL <span class="sep">|</span></span>
+                  <span class="glider-type">Discus 2bFES <span class="sep">|</span></span>
+                  <span class="glider-type">Discus 2cFES 15m <span class="sep">|</span></span>
                   <span class="glider-type">Discus a <span class="sep">|</span></span>
                   <span class="glider-type">Discus b WL <span class="sep">|</span></span>
                   <span class="glider-type">Genesis <span class="sep">|</span></span>
@@ -556,16 +557,7 @@ expression: html
         <table>
             <tr>
               <td>
-                  <span class="glider-type">Discus 2a</span>
-              </td>
-              <td>1.000</td>
-            </tr>
-            <tr>
-              <td>
-                  <span class="glider-type">Discus 2b <span class="sep">|</span></span>
-                  <span class="glider-type">Discus 2c 15m <span class="sep">|</span></span>
-                  <span class="glider-type">Discus 2cT 15m <span class="sep">|</span></span>
-                  <span class="glider-type">Discus 2T <span class="sep">|</span></span>
+                  <span class="glider-type">Discus 2a <span class="sep">|</span></span>
                   <span class="glider-type">LAK-19 15m <span class="sep">|</span></span>
                   <span class="glider-type">LAK-19 T 15m <span class="sep">|</span></span>
                   <span class="glider-type">LS 8 <span class="sep">|</span></span>
@@ -583,7 +575,10 @@ expression: html
                   <span class="glider-type">AS 34 Me 15m <span class="sep">|</span></span>
                   <span class="glider-type">ASW 28 <span class="sep">|</span></span>
                   <span class="glider-type">ASW 28 E <span class="sep">|</span></span>
-                  <span class="glider-type">Discus 2cFES 15m <span class="sep">|</span></span>
+                  <span class="glider-type">Discus 2b <span class="sep">|</span></span>
+                  <span class="glider-type">Discus 2c 15m <span class="sep">|</span></span>
+                  <span class="glider-type">Discus 2cT 15m <span class="sep">|</span></span>
+                  <span class="glider-type">Discus 2T <span class="sep">|</span></span>
                   <span class="glider-type">Discus a WL <span class="sep">|</span></span>
                   <span class="glider-type">LS 8e neo</span>
               </td>
@@ -593,6 +588,8 @@ expression: html
               <td>
                   <span class="glider-type">ASW 24 E WL <span class="sep">|</span></span>
                   <span class="glider-type">ASW 24 WL <span class="sep">|</span></span>
+                  <span class="glider-type">Discus 2bFES <span class="sep">|</span></span>
+                  <span class="glider-type">Discus 2cFES 15m <span class="sep">|</span></span>
                   <span class="glider-type">Discus a <span class="sep">|</span></span>
                   <span class="glider-type">Discus b WL <span class="sep">|</span></span>
                   <span class="glider-type">Genesis <span class="sep">|</span></span>
@@ -666,7 +663,6 @@ expression: html
                   <span class="glider-type">DG 800S 15m <span class="sep">|</span></span>
                   <span class="glider-type">DG 808C 15m <span class="sep">|</span></span>
                   <span class="glider-type">DG 808S 15m <span class="sep">|</span></span>
-                  <span class="glider-type">Discus 2a <span class="sep">|</span></span>
                   <span class="glider-type">LAK-17A 15m <span class="sep">|</span></span>
                   <span class="glider-type">LAK-17A T 15m <span class="sep">|</span></span>
                   <span class="glider-type">LAK-17B FES 15m <span class="sep">|</span></span>
@@ -686,10 +682,7 @@ expression: html
                   <span class="glider-type">ASW 20 B/C-J WL <span class="sep">|</span></span>
                   <span class="glider-type">DG 600 <span class="sep">|</span></span>
                   <span class="glider-type">DG 600M <span class="sep">|</span></span>
-                  <span class="glider-type">Discus 2b <span class="sep">|</span></span>
-                  <span class="glider-type">Discus 2c 15m <span class="sep">|</span></span>
-                  <span class="glider-type">Discus 2cT 15m <span class="sep">|</span></span>
-                  <span class="glider-type">Discus 2T <span class="sep">|</span></span>
+                  <span class="glider-type">Discus 2a <span class="sep">|</span></span>
                   <span class="glider-type">LAK-19 15m <span class="sep">|</span></span>
                   <span class="glider-type">LAK-19 T 15m <span class="sep">|</span></span>
                   <span class="glider-type">LS 6 <span class="sep">|</span></span>
@@ -715,7 +708,10 @@ expression: html
                   <span class="glider-type">ASW 20,F,L-J WL <span class="sep">|</span></span>
                   <span class="glider-type">ASW 28 <span class="sep">|</span></span>
                   <span class="glider-type">ASW 28 E <span class="sep">|</span></span>
-                  <span class="glider-type">Discus 2cFES 15m <span class="sep">|</span></span>
+                  <span class="glider-type">Discus 2b <span class="sep">|</span></span>
+                  <span class="glider-type">Discus 2c 15m <span class="sep">|</span></span>
+                  <span class="glider-type">Discus 2cT 15m <span class="sep">|</span></span>
+                  <span class="glider-type">Discus 2T <span class="sep">|</span></span>
                   <span class="glider-type">Discus a WL <span class="sep">|</span></span>
                   <span class="glider-type">fs 32 <span class="sep">|</span></span>
                   <span class="glider-type">Glasflügel 304 <span class="sep">|</span></span>
@@ -737,6 +733,8 @@ expression: html
                   <span class="glider-type">ASW 20,F,L-J <span class="sep">|</span></span>
                   <span class="glider-type">ASW 24 E WL <span class="sep">|</span></span>
                   <span class="glider-type">ASW 24 WL <span class="sep">|</span></span>
+                  <span class="glider-type">Discus 2bFES <span class="sep">|</span></span>
+                  <span class="glider-type">Discus 2cFES 15m <span class="sep">|</span></span>
                   <span class="glider-type">Discus a <span class="sep">|</span></span>
                   <span class="glider-type">Discus b WL <span class="sep">|</span></span>
                   <span class="glider-type">Genesis <span class="sep">|</span></span>
@@ -883,6 +881,7 @@ expression: html
               <span class="glider-type">AS 33 Me 18m <span class="sep">|</span></span>
               <span class="glider-type">ASH 25 EB 28 <span class="sep">|</span></span>
               <span class="glider-type">ASW 22 BLE (810 kg) <span class="sep">|</span></span>
+              <span class="glider-type">Diana 4 ER <span class="sep">|</span></span>
               <span class="glider-type">Diana-3 <span class="sep">|</span></span>
               <span class="glider-type">JS3 18m <span class="sep">|</span></span>
               <span class="glider-type">JS3 RES 18m <span class="sep">|</span></span>
@@ -940,7 +939,6 @@ expression: html
               <span class="glider-type">Nimbus 3M 25.5m <span class="sep">|</span></span>
               <span class="glider-type">Nimbus 3T 25.5m <span class="sep">|</span></span>
               <span class="glider-type">Nimbus 4D (750 kg) <span class="sep">|</span></span>
-              <span class="glider-type">Ventus 2 cxa <span class="sep">|</span></span>
               <span class="glider-type">Ventus 2cxa 18m</span>
             </td>
             <td>118</td>
@@ -1026,18 +1024,11 @@ expression: html
           <tr>
             <td>
               <span class="glider-type">AS 34 Me 18m <span class="sep">|</span></span>
-              <span class="glider-type">ASW 28 18m <span class="sep">|</span></span>
-              <span class="glider-type">ASW 28 E 18m <span class="sep">|</span></span>
-              <span class="glider-type">Discus 2c 18m <span class="sep">|</span></span>
-              <span class="glider-type">Discus 2cT 18m <span class="sep">|</span></span>
               <span class="glider-type">Glasflügel 604 24m <span class="sep">|</span></span>
               <span class="glider-type">LAK-19 18m <span class="sep">|</span></span>
               <span class="glider-type">LAK-19 T 18m <span class="sep">|</span></span>
               <span class="glider-type">LS 5 <span class="sep">|</span></span>
               <span class="glider-type">LS 6 17.5m <span class="sep">|</span></span>
-              <span class="glider-type">LS 8 18m (575 kg) <span class="sep">|</span></span>
-              <span class="glider-type">LS 8 Jet 18m (575 kg) <span class="sep">|</span></span>
-              <span class="glider-type">LS 8T 18m (575 kg) <span class="sep">|</span></span>
               <span class="glider-type">LS 9 <span class="sep">|</span></span>
               <span class="glider-type">SZD-56-2 Diana 2 <span class="sep">|</span></span>
               <span class="glider-type">Ventus c 18m <span class="sep">|</span></span>
@@ -1051,7 +1042,10 @@ expression: html
               <span class="glider-type">AS 33 15m <span class="sep">|</span></span>
               <span class="glider-type">AS 33 Es 15m <span class="sep">|</span></span>
               <span class="glider-type">AS 33 Me 15m <span class="sep">|</span></span>
-              <span class="glider-type">Discus 2cFES 18m <span class="sep">|</span></span>
+              <span class="glider-type">ASW 28 18m <span class="sep">|</span></span>
+              <span class="glider-type">ASW 28 E 18m <span class="sep">|</span></span>
+              <span class="glider-type">Discus 2c 18m <span class="sep">|</span></span>
+              <span class="glider-type">Discus 2cT 18m <span class="sep">|</span></span>
               <span class="glider-type">Duo Discus X (750 kg) <span class="sep">|</span></span>
               <span class="glider-type">Duo Discus XL (750 kg) <span class="sep">|</span></span>
               <span class="glider-type">Duo Discus XLT (750 kg) <span class="sep">|</span></span>
@@ -1059,10 +1053,9 @@ expression: html
               <span class="glider-type">JS3 15m <span class="sep">|</span></span>
               <span class="glider-type">JS3 RES 15m <span class="sep">|</span></span>
               <span class="glider-type">JS3 TJ 15m <span class="sep">|</span></span>
-              <span class="glider-type">LS 8 18m (525 kg) <span class="sep">|</span></span>
-              <span class="glider-type">LS 8 Jet 18m (525 kg) <span class="sep">|</span></span>
-              <span class="glider-type">LS 8e 18m <span class="sep">|</span></span>
-              <span class="glider-type">LS 8T 18m (525 kg) <span class="sep">|</span></span>
+              <span class="glider-type">LS 8 18m (575 kg) <span class="sep">|</span></span>
+              <span class="glider-type">LS 8 Jet 18m (575 kg) <span class="sep">|</span></span>
+              <span class="glider-type">LS 8T 18m (575 kg) <span class="sep">|</span></span>
               <span class="glider-type">SB 10 <span class="sep">|</span></span>
               <span class="glider-type">SZD-56-2 Diana 2 FES <span class="sep">|</span></span>
               <span class="glider-type">Ventus 2a <span class="sep">|</span></span>
@@ -1089,6 +1082,7 @@ expression: html
               <span class="glider-type">DG 1000 (790 kg) <span class="sep">|</span></span>
               <span class="glider-type">DG 600 17m <span class="sep">|</span></span>
               <span class="glider-type">DG 600M 17m <span class="sep">|</span></span>
+              <span class="glider-type">Discus 2cFES 18m <span class="sep">|</span></span>
               <span class="glider-type">DuckHawk <span class="sep">|</span></span>
               <span class="glider-type">Duo Discus T WL (700 kg) <span class="sep">|</span></span>
               <span class="glider-type">Duo Discus WL (700 kg) <span class="sep">|</span></span>
@@ -1098,6 +1092,10 @@ expression: html
               <span class="glider-type">Glasflügel 604 <span class="sep">|</span></span>
               <span class="glider-type">LAK 12R 20m <span class="sep">|</span></span>
               <span class="glider-type">LS 11 <span class="sep">|</span></span>
+              <span class="glider-type">LS 8 18m (525 kg) <span class="sep">|</span></span>
+              <span class="glider-type">LS 8 Jet 18m (525 kg) <span class="sep">|</span></span>
+              <span class="glider-type">LS 8e 18m <span class="sep">|</span></span>
+              <span class="glider-type">LS 8T 18m (525 kg) <span class="sep">|</span></span>
               <span class="glider-type">Mü 31 <span class="sep">|</span></span>
               <span class="glider-type">Nimbus 2 <span class="sep">|</span></span>
               <span class="glider-type">Nimbus 2b <span class="sep">|</span></span>
@@ -1149,7 +1147,6 @@ expression: html
               <span class="glider-type">DG 800S 15m <span class="sep">|</span></span>
               <span class="glider-type">DG 808C 15m <span class="sep">|</span></span>
               <span class="glider-type">DG 808S 15m <span class="sep">|</span></span>
-              <span class="glider-type">Discus 2a <span class="sep">|</span></span>
               <span class="glider-type">Glasflügel 304 17m <span class="sep">|</span></span>
               <span class="glider-type">HpH 304 CZ 17.4m <span class="sep">|</span></span>
               <span class="glider-type">Kestrel 19m <span class="sep">|</span></span>
@@ -1182,10 +1179,7 @@ expression: html
               <span class="glider-type">DG 505 MB 22m <span class="sep">|</span></span>
               <span class="glider-type">DG 600 <span class="sep">|</span></span>
               <span class="glider-type">DG 600M <span class="sep">|</span></span>
-              <span class="glider-type">Discus 2b <span class="sep">|</span></span>
-              <span class="glider-type">Discus 2c 15m <span class="sep">|</span></span>
-              <span class="glider-type">Discus 2cT 15m <span class="sep">|</span></span>
-              <span class="glider-type">Discus 2T <span class="sep">|</span></span>
+              <span class="glider-type">Discus 2a <span class="sep">|</span></span>
               <span class="glider-type">LAK-19 15m <span class="sep">|</span></span>
               <span class="glider-type">LAK-19 T 15m <span class="sep">|</span></span>
               <span class="glider-type">LS 6 <span class="sep">|</span></span>
@@ -1214,7 +1208,10 @@ expression: html
               <span class="glider-type">ASW 20,F,L-J WL <span class="sep">|</span></span>
               <span class="glider-type">ASW 28 <span class="sep">|</span></span>
               <span class="glider-type">ASW 28 E <span class="sep">|</span></span>
-              <span class="glider-type">Discus 2cFES 15m <span class="sep">|</span></span>
+              <span class="glider-type">Discus 2b <span class="sep">|</span></span>
+              <span class="glider-type">Discus 2c 15m <span class="sep">|</span></span>
+              <span class="glider-type">Discus 2cT 15m <span class="sep">|</span></span>
+              <span class="glider-type">Discus 2T <span class="sep">|</span></span>
               <span class="glider-type">Discus a WL <span class="sep">|</span></span>
               <span class="glider-type">fs 32 <span class="sep">|</span></span>
               <span class="glider-type">Glasflügel 304 <span class="sep">|</span></span>
@@ -1238,6 +1235,8 @@ expression: html
               <span class="glider-type">ASW 24 E WL <span class="sep">|</span></span>
               <span class="glider-type">ASW 24 WL <span class="sep">|</span></span>
               <span class="glider-type">B12 <span class="sep">|</span></span>
+              <span class="glider-type">Discus 2bFES <span class="sep">|</span></span>
+              <span class="glider-type">Discus 2cFES 15m <span class="sep">|</span></span>
               <span class="glider-type">Discus a <span class="sep">|</span></span>
               <span class="glider-type">Discus b WL <span class="sep">|</span></span>
               <span class="glider-type">fs 33 <span class="sep">|</span></span>
@@ -1262,6 +1261,8 @@ expression: html
               <span class="glider-type">ASW 24 B <span class="sep">|</span></span>
               <span class="glider-type">ASW 24 E <span class="sep">|</span></span>
               <span class="glider-type">D 40 <span class="sep">|</span></span>
+              <span class="glider-type">DG 1000S neo 18m <span class="sep">|</span></span>
+              <span class="glider-type">DG 1000T neo 18m <span class="sep">|</span></span>
               <span class="glider-type">DG 200 <span class="sep">|</span></span>
               <span class="glider-type">DG 200 17m <span class="sep">|</span></span>
               <span class="glider-type">DG 400 <span class="sep">|</span></span>
@@ -1286,11 +1287,10 @@ expression: html
               <span class="glider-type">Calif A 21 <span class="sep">|</span></span>
               <span class="glider-type">Calif A 21 SJ <span class="sep">|</span></span>
               <span class="glider-type">D 36 <span class="sep">|</span></span>
+              <span class="glider-type">DG 1000e neo 18m <span class="sep">|</span></span>
               <span class="glider-type">DG 1000M 18m <span class="sep">|</span></span>
               <span class="glider-type">DG 1000S 18m <span class="sep">|</span></span>
-              <span class="glider-type">DG 1000S neo 18m <span class="sep">|</span></span>
               <span class="glider-type">DG 1000T 18m <span class="sep">|</span></span>
-              <span class="glider-type">DG 1000T neo 18m <span class="sep">|</span></span>
               <span class="glider-type">DG 300 WL <span class="sep">|</span></span>
               <span class="glider-type">DG 300G WL <span class="sep">|</span></span>
               <span class="glider-type">DG 303 <span class="sep">|</span></span>
@@ -1309,7 +1309,6 @@ expression: html
               <span class="glider-type">Applebay Zuni II <span class="sep">|</span></span>
               <span class="glider-type">CB-15 Crystal <span class="sep">|</span></span>
               <span class="glider-type">DG 1000 neo 18m FG <span class="sep">|</span></span>
-              <span class="glider-type">DG 1000e neo 18m <span class="sep">|</span></span>
               <span class="glider-type">DG 300 <span class="sep">|</span></span>
               <span class="glider-type">DG 500 20m <span class="sep">|</span></span>
               <span class="glider-type">DG 500 M 20m <span class="sep">|</span></span>
