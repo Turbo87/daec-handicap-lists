@@ -1,6 +1,6 @@
 use crate::{pdf, Options};
 use anyhow::Context;
-use minijinja::{context, Environment};
+use minijinja::{context, value::Serde, Environment};
 use std::collections::HashMap;
 use std::fs;
 use std::fs::File;
@@ -52,7 +52,10 @@ pub fn generate_dmst(opts: &Options) -> anyhow::Result<()> {
     let env = Environment::new();
     let template = fs::read_to_string(opts.assets.join("dmst.jinja"))?;
     let template = env.template_from_str(&template)?;
-    let output = template.render(context! { categories, handicaps })?;
+    let output = template.render(context! {
+        categories,
+        handicaps => Serde(&handicaps),
+    })?;
 
     fs::create_dir_all(&opts.output)?;
     let file_path = opts.output.join("dmst.html");
