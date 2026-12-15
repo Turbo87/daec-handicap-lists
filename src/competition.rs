@@ -1,5 +1,5 @@
 use crate::{pdf, Options};
-use minijinja::{context, Environment, State};
+use minijinja::{context, value::Serde, Environment, State};
 use serde::Deserialize;
 use std::fs;
 use std::fs::File;
@@ -92,7 +92,10 @@ pub fn generate_competition(opts: &Options) -> anyhow::Result<()> {
 
     let template = fs::read_to_string(opts.assets.join("competition.jinja"))?;
     let template = env.template_from_str(&template)?;
-    let output = template.render(context! { handicaps, classes })?;
+    let output = template.render(context! {
+        handicaps => Serde(&handicaps),
+        classes => Serde(&classes),
+    })?;
 
     fs::create_dir_all(&opts.output)?;
     let file_path = opts.output.join("competition.html");
